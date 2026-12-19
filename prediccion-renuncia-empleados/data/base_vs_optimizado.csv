@@ -1,0 +1,6 @@
+﻿,Modelo base,Modelo optimizado,Diferencia
+Accuracy,0.85,0.8625,0.0125
+Precisión,0.8125,0.7895,-0.023
+Recall,0.5909,0.6818,0.0909
+F1-Score,0.6842,0.7317,0.0475
+AUC-ROC,0.9185,0.9161,-0.0024

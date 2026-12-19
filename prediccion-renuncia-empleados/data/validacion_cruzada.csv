@@ -1,0 +1,4 @@
+﻿Modelo,Fold 1,Fold 2,Fold 3,Fold 4,Fold 5,F1 medio,Desviación estándar
+Regresión Logística,0.7273,0.6842,0.7059,0.5385,0.6316,0.6575,0.0675
+Random Forest,0.6452,0.6111,0.7027,0.5,0.5625,0.6043,0.0693
+Gradient Boosting,0.6061,0.6667,0.5882,0.48,0.5294,0.5741,0.0643

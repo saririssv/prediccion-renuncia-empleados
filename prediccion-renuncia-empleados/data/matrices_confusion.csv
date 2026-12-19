@@ -1,0 +1,5 @@
+﻿Modelo,VN,FP,FN,VP
+Regresión Logística,55,3,9,13
+Random Forest,56,2,11,11
+Gradient Boosting,54,4,10,12
+Regresión Logística (optimizado),54,4,7,15
